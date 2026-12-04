@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10120f">
+  <title>Max Fitness Hub | Train Beyond Limits</title>
+  <meta name="description" content="A modern website concept for Max Fitness Hub in Varanasi. Discover training, fitness programs and a stronger you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#10120f;--panel:#191c18;--lime:#c8f31d;--white:#f5f6f0;--muted:#a4a99b}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1160px,90%);margin:auto}
+    header{position:absolute;z-index:5;top:0;width:100%;border-bottom:1px solid #ffffff20}
+    nav{height:82px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-family:"Barlow Condensed",sans-serif;font-size:27px;font-weight:900;letter-spacing:.5px;line-height:1}
+    .logo span{color:var(--lime)}
+    .links{display:flex;gap:30px;align-items:center;font-size:13px;font-weight:700}
+    .links a:hover{color:var(--lime)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--lime);color:#11150a;font-weight:800;padding:13px 20px;border-radius:3px;transition:.2s}
+    .nav-cta:hover,.btn:hover{transform:translateY(-2px);background:#dcff54}
+    .menu{display:none;background:none;border:0;color:white;font-size:27px}
+    .hero{min-height:760px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#10120ff2 0%,#10120fc9 48%,#10120f38 100%),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:160px;background:linear-gradient(transparent,var(--bg))}
+    .hero-content{position:relative;z-index:1;padding-top:90px;max-width:720px}
+    .eyebrow{color:var(--lime);font-size:12px;letter-spacing:3px;font-weight:800;text-transform:uppercase}
+    h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:.98}
+    h1{font-size:clamp(58px,9vw,112px);font-weight:900;margin:20px 0}
+    h1 span{color:var(--lime)}
+    .hero p{max-width:510px;color:#d0d2ca;font-size:16px;margin-bottom:30px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .btn-outline{border:1px solid #ffffff80;padding:12px 20px;font-weight:700;border-radius:3px}
+    .btn-outline:hover{border-color:var(--lime);color:var(--lime)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ffffff20;margin-top:-1px;position:relative;z-index:2}
+    .stat{background:var(--panel);padding:25px 28px}
+    .stat strong{font:800 34px "Barlow Condensed";color:var(--lime);display:block}
+    .stat span{font-size:11px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}
+    section{padding:100px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:38px}
+    .section-head h2{font-size:clamp(42px,6vw,66px);max-width:560px}
+    .section-head h2 span{color:var(--lime)}
+    .section-head p{color:var(--muted);max-width:360px;font-size:14px}
+    .programs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .program{min-height:330px;position:relative;overflow:hidden;background:#242820}
+    .program img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;opacity:.62;transition:.4s}
+    .program:hover img{transform:scale(1.06);opacity:.78}
+    .program:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#0c0e0beF)}
+    .program-info{position:absolute;z-index:1;bottom:25px;left:25px;right:25px}
+    .program-info h3{font-size:34px;margin-bottom:7px}
+    .program-info p{font-size:13px;color:#d1d4ca}
+    .about{background:#171a15}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+    .about-photo{height:480px;position:relative}
+    .about-photo img{width:100%;height:100%;object-fit:cover}
+    .photo-tag{position:absolute;bottom:20px;right:-18px;background:var(--lime);color:#10120f;padding:17px 22px;font:800 24px "Barlow Condensed";text-transform:uppercase}
+    .about-copy h2{font-size:clamp(42px,6vw,65px);margin:16px 0 20px}
+    .about-copy h2 span{color:var(--lime)}
+    .about-copy p{color:var(--muted);margin-bottom:22px}
+    .checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0 30px}
+    .checks div{font-size:13px;font-weight:700}
+    .checks b{color:var(--lime);margin-right:8px}
+    .join{padding:80px 0;background:linear-gradient(90deg,#10120feF,#10120f99),url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1800&q=85') center/cover;text-align:center}
+    .join h2{font-size:clamp(45px,7vw,76px);max-width:760px;margin:15px auto 20px}
+    .join h2 span{color:var(--lime)}
+    .join p{color:#d0d2ca;margin-bottom:27px}
+    footer{padding:28px 0;border-top:1px solid #ffffff20;color:var(--muted);font-size:12px}
+    .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){
+      .links{display:none;position:absolute;top:82px;left:0;width:100%;padding:22px 5%;background:#171a15;flex-direction:column;align-items:flex-start}
+      .links.open{display:flex}.menu{display:block}.nav-cta{display:none}
+      .hero{min-height:690px;background-position:58% center}
+      .stats{grid-template-columns:1fr}
+      .stat{padding:17px 22px}
+      section{padding:72px 0}
+      .section-head{display:block}.section-head p{margin-top:15px}
+      .programs{grid-template-columns:1fr}
+      .program{min-height:300px}
+      .about-grid{grid-template-columns:1fr;gap:42px}
+      .about-photo{height:350px;margin-right:15px}
+      .photo-tag{right:-12px}
+      .checks{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#">MAX <span>FITNESS</span> HUB<span>.</span></a>
+      <div class="links" id="navLinks">
+        <a href="#home">HOME</a><a href="#programs">PROGRAMS</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
+      </div>
+      <a class="nav-cta" href="#contact">JOIN THE MOVEMENT ↗</a>
+      <button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">MAX FITNESS HUB · VARANASI</div>
+        <h1>BUILD YOUR<br><span>STRONGEST</span><br>SELF.</h1>
+        <p>Your goals deserve more than motivation. Bring your energy, stay consistent, and make every workout count.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">START YOUR JOURNEY ↗</a><a class="btn-outline" href="#programs">EXPLORE PROGRAMS</a></div>
+      </div>
+    </div>
+  </section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><strong>YOUR GOAL</strong><span>Your pace. Your progress.</span></div>
+      <div class="stat"><strong>EVERY REP</strong><span>Stronger every session</span></div>
+      <div class="stat"><strong>NO LIMITS</strong><span>Show up. Put in the work.</span></div>
+    </div>
+  </div>
+  <section id="programs">
+    <div class="container">
+      <div class="section-head">
+        <div><div class="eyebrow">TRAIN WITH PURPOSE</div><h2>FIND YOUR <span>FIT.</span></h2></div>
+        <p>A preview of the training categories your gym website can highlight. We can update these to match your actual facilities and services.</p>
+      </div>
+      <div class="programs">
+        <article class="program"><img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80" alt="Strength training"><div class="program-info"><h3>STRENGTH</h3><p>Build strength, confidence and consistency.</p></div></article>
+        <article class="program"><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=900&q=80" alt="Cardio training"><div class="program-info"><h3>CARDIO</h3><p>Improve stamina and keep moving forward.</p></div></article>
+        <article class="program"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="Personal fitness training"><div class="program-info"><h3>FITNESS</h3><p>Make training part of your lifestyle.</p></div></article>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-photo"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85" alt="Modern gym interior"><div class="photo-tag">YOUR NEXT LEVEL STARTS HERE</div></div>
+      <div class="about-copy"><div class="eyebrow">WELCOME TO MAX FITNESS HUB</div><h2>MORE THAN A <span>WORKOUT.</span></h2><p>A great gym experience starts with the right environment and the decision to show up. Max Fitness Hub's website can help visitors discover the gym, explore its facilities and take the next step.</p><div class="checks"><div><b>✦</b> Goal-focused training</div><div><b>✦</b> A motivating atmosphere</div><div><b>✦</b> Fitness for every level</div><div><b>✦</b> Progress through consistency</div></div><a class="btn" href="#contact">GET IN TOUCH ↗</a></div>
+    </div>
+  </section>
+  <section class="join" id="contact">
+    <div class="container">
+      <div class="eyebrow">READY WHEN YOU ARE</div>
+      <h2>YOUR FITNESS JOURNEY <span>STARTS TODAY.</span></h2>
+      <p>Interested in training at Max Fitness Hub? Contact the gym to learn more.</p>
+      <a class="btn" href="mailto:">CONTACT THE GYM ↗</a>
+    </div>
+  </section>
+</main>
+<footer><div class="container footer-row"><div>© 2026 MAX FITNESS HUB · WEBSITE CONCEPT</div><div>Designed as a free homepage preview</div></div></footer>
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('open')));
+</script>
+</body>
+</html>
